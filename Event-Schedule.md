@@ -104,3 +104,7 @@ function getScheduleReadable(eventKey) {...}
 |          86         | March 10, 2018 11:47:00 AM EST |  2556 |  5412 |  456  |  1744  |  4622  |   108  |    116    |     314    |
 
 </details>
+
+<br/>
+
+[**Back to Home**](https://github.com/RamTech59FRC/GAS-TBA_APIv3-Library/wiki)
