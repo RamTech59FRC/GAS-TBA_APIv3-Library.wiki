@@ -11,6 +11,9 @@ The Event Schedule Breakdown function can be called by calling the function getS
 function getScheduleReadable(eventKey) {...}
 ```
 
+<details>
+	<summary>Event Schedule Sample</summary>
+	
 | Qualification Match |           Start Time           | Red 1 | Red 2 | Red 3 | Blue 1 | Blue 2 | Blue 3 | Red Final | Blue Final |
 |:-------------------:|:------------------------------:|:-----:|:-----:|:-----:|:------:|:------:|:------:|:---------:|:----------:|
 |          1          |  March 9, 2018 9:10:00 AM EST  |  2797 |  5753 |  1557 |  2425  |  4562  |  6473  |    165    |     306    |
@@ -99,3 +102,5 @@ function getScheduleReadable(eventKey) {...}
 |          84         | March 10, 2018 11:33:00 AM EST |  6527 |  4118 |  4481 |  2797  |  1902  |  2425  |     98    |     366    |
 |          85         | March 10, 2018 11:40:00 AM EST |  1872 |  4065 |  1649 |  4471  |  1592  |  7194  |    109    |     296    |
 |          86         | March 10, 2018 11:47:00 AM EST |  2556 |  5412 |  456  |  1744  |  4622  |   108  |    116    |     314    |
+
+</details>
