@@ -116,6 +116,8 @@ Below are links to the different readable functions that are available in the li
 
 [**Event Rankings**](https://github.com/RamTech59FRC/GAS-TBA_APIv3-Library/wiki/Event-Rankings)
 
+[**Event Schedule**](https://github.com/RamTech59FRC/GAS-TBA_APIv3-Library/wiki/Event-Schedule)
+
 ***
 ## Credits
 Import JSON into Google Sheets, this library adds various ImportJSON functions to your spreadsheet<br> 
