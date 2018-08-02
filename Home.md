@@ -104,7 +104,7 @@ To install this Library, navigate to the spreadsheet you want to use for your pr
 Below is a list of all the functions that are a part of the TBAv3 Lib. This library included the functions to get raw data straight from The Blue Alliance along with some useful views of certain data. If you feel like something should be added or improved please submit an issue detailing what you would like to see.
 
 ***
-## TBA API Functions
+### TBA API Functions
 Below are links to each of The Blue Alliance Function Headers that link to JSDoc detailing what each function does.
 
 [**District Functions**](https://github.com/RamTech59FRC/GAS-TBA_APIv3-Library/wiki/District-Functions)
@@ -118,7 +118,7 @@ Below are links to each of The Blue Alliance Function Headers that link to JSDoc
 [**Team Functions**](https://github.com/RamTech59FRC/GAS-TBA_APIv3-Library/wiki/Team-Functions)
 
 ***
-## Readable Functions
+### Readable Functions
 Below are links to the different readable functions that are available in the library.
 
 [**Match Breakdown**](https://github.com/RamTech59FRC/GAS-TBA_APIv3-Library/wiki/Match-Breakdown)
