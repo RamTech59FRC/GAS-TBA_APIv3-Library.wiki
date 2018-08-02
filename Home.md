@@ -52,9 +52,10 @@ Copy the Lib_Func function from the README and post it into your script bound to
 
 
 #### 2. Copying to Script
-This installation, unlike the first way, is more straightforward however is only useful for purposes where the script is being used for a single project. 
+This installation, unlike the first one, is only useful for purposes where the script is being used for a single project. 
 
-WIP
+To install this Library, navigate to the spreadsheet you want to use for your project. Then follow the same steps as the Library Install to copy the code to your new script. From there you can use the code by calling the functions like any other custom function. 
+
 
 ***
 ## Content  
