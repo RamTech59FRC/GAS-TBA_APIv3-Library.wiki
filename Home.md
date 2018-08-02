@@ -1,8 +1,17 @@
 # Google Apps Script - The Blue Alliance APIv3 Library Wiki
+##### Table of Contents
+* [Installation](#installation)
+  * [Library Installation](#1._Library_Installation)
+  * [Copying to Script](#2._Copying_to_Script)
+* [Functions](#functions)
+  * [TBA API Functions](#TBA_API_Functions)
+  * [Readable Functions](#Readable_Functions)
+* [Credits](#credits)
+
 ## Installation
 There are two methods to install The Blue Alliance APIv3 Library (TBAv3 Lib) for Google Apps Script (GAS):
  
-	1. Creating as standalone script in GAS and using it as a library. 
+	1. Creating a standalone script in GAS and using it as a library. 
 	2. Copying the TBAv3 Lib into the script that you are using
 
 To make these installs simple, we will be using [Google Apps Script GitHub Assistant](https://chrome.google.com/webstore/detail/google-apps-script-github/lfjcgcmkmjjlieihflfhjopckgpelofo) to copy your personal fork into your project. This will also ensure that you can keep an up to date copy pending any changes to the script library.
@@ -91,7 +100,7 @@ To install this Library, navigate to the spreadsheet you want to use for your pr
 
 
 ***
-## Content  
+## Functions
 Below is a list of all the functions that are a part of the TBAv3 Lib. This library included the functions to get raw data straight from The Blue Alliance along with some useful views of certain data. If you feel like something should be added or improved please submit an issue detailing what you would like to see.
 
 ***
