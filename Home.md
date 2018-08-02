@@ -2,7 +2,7 @@
 ## Installation
 There are two methods to install The Blue Alliance APIv3 Library (TBAv3 Lib) for Google Apps Script (GAS):
  
-	1. Creating as standalone script in GAS and use this as a library. 
+	1. Creating as standalone script in GAS and using it as a library. 
 	2. Copying the TBAv3 Lib into the script that you are using
 
 To make these installs simple, we will be using [Google Apps Script GitHub Assistant](https://chrome.google.com/webstore/detail/google-apps-script-github/lfjcgcmkmjjlieihflfhjopckgpelofo) to copy your personal fork into your project. This will also ensure that you can keep an up to date copy pending any changes to the script library.
