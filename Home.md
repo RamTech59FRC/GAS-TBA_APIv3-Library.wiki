@@ -1,11 +1,11 @@
 # Google Apps Script - The Blue Alliance APIv3 Library Wiki
 ##### Table of Contents
 * [Installation](#installation)
-  * [Library Installation](#1._Library_Installation)
-  * [Copying to Script](#2._Copying_to_Script)
+  * [Library Installation](#1.-Library-Installation)
+  * [Copying to Script](#2.-Copying-to-Script)
 * [Functions](#functions)
-  * [TBA API Functions](#TBA_API_Functions)
-  * [Readable Functions](#Readable_Functions)
+  * [TBA API Functions](#TBA-API-Functions)
+  * [Readable Functions](#Readable-Functions)
 * [Credits](#credits)
 
 ## Installation
