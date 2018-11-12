@@ -55,31 +55,29 @@ To call TBAv3 Lib functions from inside a Spreadsheet you need to use the Lib_Fu
 
 \* Doing it this way will not show you the documentation for each function.
 
-Copy the Lib_Func function from below and post it into your script bound to your sheet. This will allow you to call the TBAv3 Lib from the spreadsheet that you want to use. 
+Copy the TBA_FUNC function from below and post it into your script bound to your sheet. This will allow you to call the TBAv3 Lib from the spreadsheet that you want to use. 
 
 <details>
- <summary>LIB_FUNC</summary>
+ <summary>TBA_FUNC</summary>
 
 ```js
-function LIB_FUNC(libraryName, functionName) {
+function TBA_FUNC(functionName) {
   var result;
-  var lib = this[libraryName];
+  var lib = this["TBAapi"];
   var extraArgs = [];
 
   if (lib) {
     var func = lib[functionName];
 
     if (func) {
-      if (arguments.length > 2) {
-        extraArgs = Array.apply(null, arguments).slice(2);
+      if (arguments.length > 1) {
+        extraArgs = Array.apply(null, arguments).slice(1);
       }
 
       result = func.apply(this, extraArgs);
     } else {
       throw "No such function: " + functionName;
     }
-  } else {
-    throw "No such library: " + libraryName;
   }
 
   return result;
@@ -90,7 +88,7 @@ Credit: [Joe Lynch's Answer - Stack Overflow](https://stackoverflow.com/question
 
 You can see an example below.
 
-` LIB_FUNC("TBA_api", "status") ` 
+` TBA_FUNC("TBA_api", "status") ` 
 
 
 #### 2. Copying to Script
