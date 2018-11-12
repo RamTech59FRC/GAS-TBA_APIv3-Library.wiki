@@ -51,7 +51,7 @@ Now you will be able to call any function in the TBAv3 Lib within the script its
 
 ` TBA_api.status(); `
 
-To call TBAv3 Lib functions from inside a Spreadsheet you need to use the Lib_Func function. You must provide the Library Name, the Function Name, and any extra arguments that the function will take.*
+To call TBAv3 Lib functions from inside a Spreadsheet you need to use the TBA_FUNC function. You must provide the  the Function Name and any extra arguments that the function will take.*
 
 \* Doing it this way will not show you the documentation for each function.
 
@@ -88,7 +88,7 @@ Credit: [Joe Lynch's Answer - Stack Overflow](https://stackoverflow.com/question
 
 You can see an example below.
 
-` TBA_FUNC("TBA_api", "status") ` 
+` TBA_FUNC("status") ` 
 
 
 #### 2. Copying to Script
